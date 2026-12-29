@@ -3,15 +3,17 @@
 A multi-step AI copilot for post-trade exception handling at Northbridge Securities (fictional).
 The full brief is in [`docs/Evolving_Project_Settlement_Desk_Copilot.pdf`](docs/).
 
-## Team and roles
+## Roles
 
-| Member | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
-|---|---|---|---|---|
-| M1 – _name_ | Client Lead | Trust and Eval | Platform | Builder |
-| M2 – _name_ | Architect | Client Lead | Trust and Eval | Platform |
-| M3 – _name_ | Builder | Architect | Client Lead | Trust and Eval |
-| M4 – _name_ | Platform | Builder | Architect | Client Lead |
-| M5 – _name_ | Trust and Eval | Platform | Builder | Architect |
+Solo project: I wear every hat from the brief myself, sprint by sprint.
+
+| Hat | What I own in it |
+|---|---|
+| Client Lead | Problem, value and the story; leads discovery |
+| Solution Architect | Options, design, trade-offs; where the agent stops |
+| AI Builder | Models, RAG, agents and tools |
+| Platform and DevOps | Environments, deployment, pipelines and cost |
+| Trust and Eval | Security, governance, evals and risk |
 
 ## Repository layout
 
@@ -59,7 +61,7 @@ Most nodes are stubs marked `TODO(<increment id>)`. Replace them one increment a
 
 ## Conventions (from the brief)
 
-- One small PR per increment, reviewed by someone in a different role.
+- One small PR per increment. Before merging, I review it wearing a different hat from the one I built it in.
 - Disclose AI-assisted commits in the PR description. The author must be able to explain every line.
 - No real client data, no secrets, and no model keys in notebooks or logs.
 - Once the Sprint 4 gate exists, every PR that changes prompts or retrieval must run the offline evals.

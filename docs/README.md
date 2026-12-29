@@ -12,4 +12,4 @@ numbered folders follow the engineering conventions in the project brief:
 | `05-security` | data sensitivity inventory, threat model, red-team log, compliance mapping | 1, 3 |
 | `06-eval` | eval metrics, retrieval baseline, eval reports | 1, 2, 4 |
 | `07-runbook` | production readiness checklist, runbook | 4 |
-| `role-logs` | one page per member per sprint: `sprint-N-<name>.md` | all |
+| `role-logs` | one page per hat per sprint: `sprint-N-<hat>.md` | all |
