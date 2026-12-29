@@ -1,0 +1,5 @@
+[
+  {"counterparty_id": "CP-ALPHA", "custodian_bic": "ALPHUS33XXX", "account_number": "000111222333", "currency": "USD"},
+  {"counterparty_id": "CP-BETA", "custodian_bic": "BETAGB2LXXX", "account_number": "444555666777", "currency": "EUR"},
+  {"counterparty_id": "CP-GAMMA", "custodian_bic": "GAMMDEFFXXX", "account_number": "888999000111", "currency": "USD"}
+]

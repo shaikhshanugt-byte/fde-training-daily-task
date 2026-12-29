@@ -1,0 +1,10 @@
+[
+  {"break_id": "B-001", "trade_id": "T-1001", "counterparty_id": "CP-ALPHA",
+   "description": "SSI mismatch: counterparty custodian BIC differs from our standing settlement instruction."},
+  {"break_id": "B-002", "trade_id": "T-1002", "counterparty_id": "CP-BETA",
+   "description": "Price mismatch between confirmation and booked trade (101.25 vs 101.52)."},
+  {"break_id": "B-003", "trade_id": "T-1003", "counterparty_id": "CP-ALPHA",
+   "description": "Block trade allocation missing for two sub-accounts."},
+  {"break_id": "B-004", "trade_id": "T-1004", "counterparty_id": "CP-GAMMA",
+   "description": "Counterparty email unclear, see thread."}
+]

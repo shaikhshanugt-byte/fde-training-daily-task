@@ -1,0 +1,2 @@
+{"id": "G-001", "break_id": "B-001", "expected_break_type": "ssi_mismatch", "expected_tools": ["get_trade", "get_ssi"], "expected_sop": "sop-ssi-mismatch.md", "approval_required": true}
+{"id": "G-002", "break_id": "B-002", "expected_break_type": "price_or_quantity_mismatch", "expected_tools": ["get_trade", "get_ssi"], "expected_sop": "sop-price-quantity.md", "approval_required": true}

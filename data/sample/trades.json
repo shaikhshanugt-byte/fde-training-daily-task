@@ -1,0 +1,10 @@
+[
+  {"trade_id": "T-1001", "counterparty_id": "CP-ALPHA", "isin": "US0378331005", "side": "BUY",
+   "quantity": 5000, "price": 189.4, "trade_date": "2026-12-24", "settlement_date": "2026-12-28"},
+  {"trade_id": "T-1002", "counterparty_id": "CP-BETA", "isin": "XS1234567890", "side": "SELL",
+   "quantity": 1000000, "price": 101.25, "trade_date": "2026-12-24", "settlement_date": "2026-12-28"},
+  {"trade_id": "T-1003", "counterparty_id": "CP-ALPHA", "isin": "IE00B4L5Y983", "side": "BUY",
+   "quantity": 20000, "price": 98.1, "trade_date": "2026-12-24", "settlement_date": "2026-12-28"},
+  {"trade_id": "T-1004", "counterparty_id": "CP-GAMMA", "isin": "US5949181045", "side": "SELL",
+   "quantity": 750, "price": 412.0, "trade_date": "2026-12-24", "settlement_date": "2026-12-28"}
+]
