@@ -15,6 +15,14 @@ Solo project: I wear every hat from the brief myself, sprint by sprint.
 | Platform and DevOps | Environments, deployment, pipelines and cost |
 | Trust and Eval | Security, governance, evals and risk |
 
+## Pilot slice
+
+SSI-mismatch and allocation breaks for one shift; read-only lookups and SOP references; drafts
+approved by an analyst; no writes to the Settlement Core.
+
+Problem statement last confirmed: **Day 3 (2026-12-30), confirmed with changes**. See
+[`docs/02-value`](docs/02-value/README.md).
+
 ## Repository layout
 
 ```
